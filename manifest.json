@@ -1,0 +1,60 @@
+{
+  "id": "community.fantasy-universes.marvel-style",
+  "version": "4.0.0",
+  "name": "Fantasy",
+  "description": "Fantasy universe catalogs for Wizarding World, Middle-earth, Narnia, and Percy Jackson.",
+  "logo": "https://images.metahub.space/poster/medium/tt0241527/img",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "Fantasy",
+      "id": "wizarding-world",
+      "name": "Wizarding World"
+    },
+    {
+      "type": "Fantasy",
+      "id": "harry-potter",
+      "name": "Harry Potter"
+    },
+    {
+      "type": "Fantasy",
+      "id": "fantastic-beasts",
+      "name": "Fantastic Beasts"
+    },
+    {
+      "type": "Fantasy",
+      "id": "middle-earth-chronological",
+      "name": "Middle-earth Chronological"
+    },
+    {
+      "type": "Fantasy",
+      "id": "lord-of-the-rings",
+      "name": "Lord of the Rings"
+    },
+    {
+      "type": "Fantasy",
+      "id": "the-hobbit",
+      "name": "The Hobbit"
+    },
+    {
+      "type": "Fantasy",
+      "id": "narnia",
+      "name": "Narnia"
+    },
+    {
+      "type": "Fantasy",
+      "id": "percy-jackson",
+      "name": "Percy Jackson"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "configurationRequired": false
+  }
+}

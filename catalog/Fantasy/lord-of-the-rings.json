@@ -1,0 +1,31 @@
+{
+  "metas": [
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+      "background": "https://images.metahub.space/background/medium/tt0120737/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0167261",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "poster": "https://images.metahub.space/poster/medium/tt0167261/img",
+      "background": "https://images.metahub.space/background/medium/tt0167261/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0167260",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Return of the King",
+      "year": 2003,
+      "poster": "https://images.metahub.space/poster/medium/tt0167260/img",
+      "background": "https://images.metahub.space/background/medium/tt0167260/img",
+      "posterShape": "poster"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "metas": [
+    {
+      "id": "tt0363771",
+      "type": "movie",
+      "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "year": 2005,
+      "poster": "https://images.metahub.space/poster/medium/tt0363771/img",
+      "background": "https://images.metahub.space/background/medium/tt0363771/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0499448",
+      "type": "movie",
+      "name": "The Chronicles of Narnia: Prince Caspian",
+      "year": 2008,
+      "poster": "https://images.metahub.space/poster/medium/tt0499448/img",
+      "background": "https://images.metahub.space/background/medium/tt0499448/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0980970",
+      "type": "movie",
+      "name": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+      "year": 2010,
+      "poster": "https://images.metahub.space/poster/medium/tt0980970/img",
+      "background": "https://images.metahub.space/background/medium/tt0980970/img",
+      "posterShape": "poster"
+    }
+  ]
+}
